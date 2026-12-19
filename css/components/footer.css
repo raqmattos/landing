@@ -1,0 +1,29 @@
+.footer {
+  background: #FFE4BF;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+}
+
+.footer-links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #B4522F;
+  font-size: 16px;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links i {
+  font-size: 24px;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+  opacity: 0.7;
+}

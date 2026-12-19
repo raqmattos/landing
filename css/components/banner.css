@@ -1,0 +1,27 @@
+.banner {
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 60px;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+.banner-title {
+  font-size: 150px;
+  font-weight: 500;
+  color: #FFF3EA;
+  margin: 0;
+}
+
+.banner .btn-main {
+  margin-top: 60px;
+  margin-bottom: 90px;
+}
+
+.banner-content {
+  margin: auto 0;
+}

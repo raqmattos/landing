@@ -1,0 +1,17 @@
+.btn-main {
+  display: inline-block;
+  padding: 16px 36px;
+  color:#FFE4BF ;
+  background: #B4522F;
+  border-radius: 40px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  box-shadow: 0 4px 12px rgba(180, 82, 47, 0.2);
+}
+
+.btn-main:hover,
+.btn-main:focus {
+  background: #FFF3EA;
+  transform: translateY(-2px);
+}
